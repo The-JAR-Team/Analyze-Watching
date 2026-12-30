@@ -1,4 +1,4 @@
-// src/components/QuestionModal.js
+// src/components/QuestionModal.jsx
 
 import React from 'react';
 

@@ -1,4 +1,4 @@
-// src/components/SessionForm.js
+// src/components/SessionForm.jsx
 
 import React, { useState, useEffect } from 'react';
 import { fetchAvailableVideos } from '../services/api';

@@ -56,7 +56,7 @@ The **Focus Session Analyzer** is a React-based web application designed to trac
    git clone https://github.com/The-JAR-Team/Analyze-Watching.git
    ```
 
-2. Install dependencies:
+2. Install dependencies (needs Node.js 22.22.2 or later on version 22, 24.15 or later on version 24, or 26 and up):
    ```bash
    npm install
    ```
@@ -66,7 +66,7 @@ The **Focus Session Analyzer** is a React-based web application designed to trac
    npm start
    ```
 
-4. Access the app at `http://localhost:3000` in your browser.
+4. Access the app at `http://localhost:5173/Analyze-Watching/` in your browser.
 
 ---
 
