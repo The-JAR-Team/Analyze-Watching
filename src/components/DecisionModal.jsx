@@ -1,4 +1,4 @@
-// src/components/DecisionModal.js
+// src/components/DecisionModal.jsx
 
 import React from 'react';
 

@@ -1,4 +1,4 @@
-// src/components/EyeDebugger.js
+// src/components/EyeDebugger.jsx
 
 import React, { useEffect, useRef } from 'react';
 import { FaceMesh } from '@mediapipe/face_mesh';

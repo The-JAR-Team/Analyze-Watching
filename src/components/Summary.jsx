@@ -1,4 +1,4 @@
-// src/components/Summary.js
+// src/components/Summary.jsx
 
 import React, { useState, useEffect } from 'react';
 import { Bar } from 'react-chartjs-2';

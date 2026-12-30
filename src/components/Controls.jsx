@@ -1,4 +1,4 @@
-// src/components/Controls.js
+// src/components/Controls.jsx
 
 import React from 'react';
 

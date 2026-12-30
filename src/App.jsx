@@ -1,4 +1,4 @@
-// src/App.js
+// src/App.jsx
 
 import React, { useState } from 'react';
 import VideoPlayer from './components/VideoPlayer';
